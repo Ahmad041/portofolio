@@ -1,0 +1,22 @@
+{
+  "name": "projects/361465727293759946",
+  "projectId": "361465727293759946",
+  "title": "UI Portofolio - Ahmad041",
+  "visibility": "PRIVATE",
+  "createTime": "2026-07-27T05:32:06.988413Z",
+  "updateTime": "2026-07-27T05:32:06.988413Z",
+  "projectType": "PROJECT_DESIGN",
+  "origin": "STITCH",
+  "deviceType": "DESKTOP",
+  "designTheme": {
+    "colorMode": "DARK",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#4F46E5",
+    "saturation": 3
+  },
+  "screens": {},
+  "metadata": {
+    "userRole": "OWNER"
+  }
+}
